@@ -1,0 +1,6 @@
+# Local environment secrets (keep API tokens out of git)
+.env
+
+# Python bytecode cache
+__pycache__/
+*.py[cod]

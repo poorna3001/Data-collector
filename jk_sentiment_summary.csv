@@ -1,0 +1,61 @@
+﻿source_name,source_type,record_type,entity,total_records,positive,negative,neutral,avg_sentiment_score,avg_word_count
+AFAQS,news,article,JK White Cement,1,1,0,0,0.8945,421.0
+Asian News International,news,article,JK White Cement,1,1,0,0,0.9741,515.0
+Best Media,news,article,JK White Cement,2,2,0,0,0.7812,405.0
+Business Standard,news,article,JK Cement (parent),28,27,1,0,0.8555,596.9
+Business Today,news,article,JK Cement (parent),6,6,0,0,0.9628,480.2
+CNBC-TV18,news,article,JK Cement (parent),6,6,0,0,0.9116,472.8
+ETBrandEquity,news,article,Acro Paints,1,1,0,0,0.981,503.0
+ETBrandEquity,news,article,JK Cement (parent),1,1,0,0,0.9842,618.0
+ETBrandEquity,news,article,JK White Cement,2,2,0,0,0.7516,325.5
+ETRealty,news,article,Acro Paints,1,0,0,1,0.0,41.0
+Economic Times,news,article,Acro Paints,1,1,0,0,0.984,391.0
+Economic Times,news,article,JK Cement (parent),21,18,2,1,0.593,1044.8
+Economic Times,news,article,JK White Cement,4,4,0,0,0.8771,322.8
+Exchange 4 Media,news,article,JK White Cement,2,2,0,0,0.9316,297.0
+Express Computer,news,article,JK Cement (parent),1,1,0,0,0.9206,1373.0
+Financial Express,news,article,Acro Paints,1,1,0,0,0.9785,435.0
+Financial Express,news,article,JK Cement (parent),18,15,3,0,0.659,725.2
+Financial Express,news,article,JK White Cement,2,2,0,0,0.9586,376.5
+Fortune India,news,article,JK Cement (parent),2,2,0,0,0.8526,546.5
+Global Cement,news,article,JK Cement (parent),2,2,0,0,0.9246,2258.0
+Goodreturns,news,article,JK Cement (parent),1,1,0,0,0.9694,1128.0
+Hindu BusinessLine,news,article,Acro Paints,1,1,0,0,0.9881,427.0
+Hindu BusinessLine,news,article,JK Cement (parent),13,12,0,1,0.8415,393.8
+India Blooms,news,article,Acro Paints,1,1,0,0,0.9943,650.0
+India Infoline,news,article,Acro Paints,2,2,0,0,0.8458,271.0
+India Infoline,news,article,JK Cement Fujairah,1,1,0,0,0.9982,601.0
+Mint,news,article,Acro Paints,2,1,1,0,-0.0407,148.0
+Mint,news,article,JK Cement (parent),18,15,2,1,0.6523,479.7
+Mint,news,article,JK Cement Fujairah,1,1,0,0,0.891,357.0
+Moneycontrol,news,article,Acro Paints,1,1,0,0,0.9849,475.0
+Moneycontrol,news,article,JK Cement (parent),39,36,1,2,0.8246,792.2
+NDTV Profit,news,article,Acro Paints,1,1,0,0,0.9771,445.0
+NDTV Profit,news,article,JK Cement (parent),9,9,0,0,0.9844,1212.6
+NDTV Profit on MSN,news,article,JK Cement (parent),2,2,0,0,0.9371,27.0
+News18,news,article,JK Cement (parent),3,3,0,0,0.9819,731.7
+Outlook Business,news,article,JK Cement (parent),4,4,0,0,0.9579,368.2
+ScanX,news,article,JK Cement (parent),2,1,1,0,0.2847,291.5
+StockTwits,social,post,JK Cement (parent),104,65,12,27,0.4082,76.7
+Times of India,news,article,Acro Paints,1,1,0,0,0.9771,456.0
+Times of India,news,article,JK Cement (parent),12,12,0,0,0.8792,328.7
+Times of India,news,article,JK White Cement,2,2,0,0,0.8458,338.5
+Twitter (X),social,post,Acro Paints,41,13,1,27,0.1899,83.2
+Twitter (X),social,post,JK Cement (parent),139,91,10,38,0.3844,115.4
+Twitter (X),social,post,JK Cement Fujairah,1,1,0,0,0.296,35.0
+Twitter (X),social,post,JK White Cement,55,15,2,38,0.1309,36.0
+Twitter (X),social,post,Toshali Cements,16,8,1,7,0.2955,108.9
+Twitter (X),social,reply,Acro Paints,2,1,0,1,0.2787,23.5
+Twitter (X),social,reply,JK Cement (parent),21,9,2,10,0.1848,47.4
+Twitter (X),social,reply,JK White Cement,22,6,0,16,0.1186,18.6
+Twitter (X),social,reply,Toshali Cements,4,3,0,1,0.5851,64.8
+ValuePickr,social,comment,JK Cement (parent),6,4,2,0,0.3354,383.7
+ValuePickr,social,post,JK Cement (parent),3,3,0,0,0.8056,673.0
+Webindia 123,news,article,JK Cement Fujairah,2,2,0,0,0.9998,4240.5
+YouTube,social,post,Acro Paints,62,19,1,42,0.1268,22.4
+YouTube,social,post,JK Cement (parent),110,36,6,68,0.1349,32.0
+YouTube,social,post,JK Cement Fujairah,58,10,11,37,-0.0179,20.7
+YouTube,social,post,JK White Cement,57,11,0,46,0.1181,28.1
+YouTube,social,post,Toshali Cements,13,4,0,9,0.1647,23.7
+Zee Business,news,article,Acro Paints,1,1,0,0,0.3818,61.0
+Zee Business,news,article,JK Cement (parent),3,2,0,1,0.6512,570.0
